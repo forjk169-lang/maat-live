@@ -6,6 +6,10 @@ A public live-party web app demo with PWA installation support.
 - Phone number: `1234`
 - Password: `1234`
 
+## সরাসরি ডাউনলোড
+
+[Maat Live PWA ডাউনলোড করুন](https://github.com/forjk169-lang/maat-live/raw/main/maat-live-pwa.zip)
+
 ## Local preview
 
 ```bash

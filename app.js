@@ -6,10 +6,7 @@ const roomDialog = document.querySelector("#room-dialog");
 const roomTitle = document.querySelector("#room-title");
 const giftFeed = document.querySelector("#gift-feed");
 const micButton = document.querySelector("#mic-button");
-const installButton = document.querySelector("#install-button");
-let deferredPrompt;
 let micActive = false;
-let audioContext;
 
 loginForm.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -59,20 +56,6 @@ document.querySelector("#create-room").addEventListener("click", () => {
   roomTitle.textContent = "আপনার পার্টি রুম";
   giftFeed.textContent = "নতুন রুম প্রস্তুত!";
   roomDialog.showModal();
-});
-
-window.addEventListener("beforeinstallprompt", (event) => {
-  event.preventDefault();
-  deferredPrompt = event;
-  installButton.classList.remove("hidden");
-});
-
-installButton.addEventListener("click", async () => {
-  if (!deferredPrompt) return;
-  deferredPrompt.prompt();
-  await deferredPrompt.userChoice;
-  deferredPrompt = null;
-  installButton.classList.add("hidden");
 });
 
 document.querySelectorAll(".bottom-nav button[data-nav]").forEach((button) => {
