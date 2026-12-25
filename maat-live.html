@@ -59,6 +59,83 @@ dialog::backdrop { background:rgba(23,19,43,.55); backdrop-filter:blur(4px); }
 .gift-feed { min-height:42px; border-radius:12px;background:rgba(255,255,255,.12);padding:12px;margin-bottom:18px; }
 .room-controls { display:flex;justify-content:center;gap:12px; }.control { height:48px;border:0;border-radius:14px;color:white;background:rgba(255,255,255,.16);padding:0 14px;font-size:18px; }.control.gift { background:#ec4899; }.control.leave { background:#ef4444;font-size:13px;font-weight:800; }.control.on { background:#22c55e; }
 @media (min-width:481px) { body { background:#ede9fe; }.app { box-shadow:0 0 50px rgba(76,29,149,.12); } }
+.app { padding: 10px 14px 92px; }
+.app-topbar { height: 54px; gap: 8px; }
+.app-topbar .brand { margin-right: auto; }
+.coin-balance { border: 1px solid #f4cf55; border-radius: 22px; padding: 7px 10px; color: #a66000; background: #fff5c4; font-weight: 800; }
+.coin-balance span { display: inline-grid; place-items: center; width: 24px; height: 24px; margin-left: 4px; border-radius: 50%; color: white; background: #f59e0b; }
+.install { height: 32px; padding: 0 9px; font-size: 11px; }
+.page-content { min-height: calc(100vh - 160px); }
+.quick-actions { display: flex; justify-content: flex-end; gap: 18px; padding: 5px 4px 9px; }
+.quick-actions button { display: grid; gap: 2px; border: 0; background: none; font-size: 21px; text-align: center; }
+.quick-actions small { font-size: 9px; color: #777087; }
+.story-row { display: flex; gap: 10px; overflow-x: auto; padding: 8px 0 14px; }
+.story { flex: 0 0 72px; display: grid; justify-items: center; gap: 5px; font-size: 11px; }
+.story-ring { width: 58px; height: 58px; display: grid; place-items: center; padding: 0; font-size: 21px; font-weight: 800; color: #7c3aed; background: linear-gradient(145deg,#fbcfe8,#c4b5fd); }
+.story-ring.live { color: white; background: linear-gradient(135deg,#ec4899,#8b5cf6); }
+.promo-banner { width: 100%; min-height: 104px; display: grid; justify-items: center; align-content: center; gap: 4px; overflow: hidden; border: 0; border-radius: 16px; color: white; background: radial-gradient(circle at 20% 100%,#f59e0b,transparent 32%),linear-gradient(120deg,#312e81,#8b5cf6 60%,#ec4899); text-shadow: 0 2px 8px #4c1d95; }
+.promo-banner span { font-size: 13px; }.promo-banner strong { font-size: 20px; font-weight: 900; }.promo-banner small { font-size: 11px; opacity: .9; }
+.feed-tabs { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-around; margin: 8px -14px 10px; padding: 8px 10px; background: rgba(255,255,255,.96); }
+.feed-tabs button { border: 0; background: none; color: #9690a2; font-size: 16px; }
+.feed-tabs button.selected { position: relative; color: #211d2a; font-weight: 800; }
+.feed-tabs button.selected::after { position: absolute; right: 28%; bottom: -5px; left: 28%; height: 3px; border-radius: 3px; background: #7c3aed; content: ""; }
+.feed-tabs .filter-button { color: #4c465c; font-size: 22px; }
+.feed-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; padding-bottom: 62px; }
+.feed-card { overflow: hidden; border-radius: 17px; background: white; box-shadow: 0 3px 10px rgba(36,26,54,.13); }
+.feed-cover { position: relative; width: 100%; aspect-ratio: .78; display: flex; align-items: flex-end; overflow: hidden; border: 0; padding: 12px 10px; color: white; text-align: left; background: linear-gradient(145deg,#312e81,#ec4899); }
+.feed-cover.music-cover { background: radial-gradient(ellipse at 50% 20%,#fbcfe8 0,#8b5cf6 35%,#312e81 100%); }
+.feed-cover.social-cover { background: radial-gradient(ellipse at 70% 20%,#fde68a 0,#fb7185 45%,#7c3aed 100%); }
+.feed-cover.ocean-cover { background: radial-gradient(ellipse at 45% 20%,#a5f3fc 0,#38bdf8 42%,#312e81 100%); }
+.feed-cover.sunset-cover { background: radial-gradient(ellipse at 50% 20%,#fed7aa 0,#f97316 45%,#9d174d 100%); }
+.feed-cover .live-badge { top: 9px; left: 9px; }
+.cover-avatar { position: absolute; top: 18%; left: 50%; display: grid; place-items: center; width: 102px; height: 102px; transform: translateX(-50%); border: 4px solid rgba(255,255,255,.64); border-radius: 50%; background: rgba(255,255,255,.2); font-size: 52px; font-weight: 800; }
+.cover-title { position: relative; z-index: 1; max-width: calc(100% - 30px); overflow: hidden; font-size: 13px; font-weight: 800; text-overflow: ellipsis; white-space: nowrap; text-shadow: 0 1px 4px #312e81; }
+.viewer-count { position: absolute; right: 8px; bottom: 11px; font-size: 10px; text-shadow: 0 1px 4px #312e81; }
+.cover-video { position: absolute; right: 9px; bottom: 42px; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #14c8c7; font-size: 18px; }
+.feed-card-info { display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 8px; }
+.avatar { flex: 0 0 38px; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; color: white; background: linear-gradient(135deg,#8b5cf6,#ec4899); font-weight: 800; }
+.avatar-music-cover { background: linear-gradient(135deg,#f472b6,#7c3aed); }.avatar-social-cover { background: linear-gradient(135deg,#f59e0b,#fb7185); }.avatar-ocean-cover { background: linear-gradient(135deg,#38bdf8,#312e81); }.avatar-sunset-cover { background: linear-gradient(135deg,#fb923c,#9d174d); }.avatar-sky { background: linear-gradient(135deg,#38bdf8,#818cf8); }
+.feed-card-info div { min-width: 0; display: grid; gap: 3px; }
+.feed-card-info strong { overflow: hidden; font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
+.feed-card-info small { overflow: hidden; color: #9690a2; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.mini-follow { margin-left: auto; border: 0; color: #7c3aed; background: #f3e8ff; border-radius: 9px; font-weight: 800; }
+.match-button { position: fixed; z-index: 4; bottom: 82px; left: 50%; display: grid; gap: 1px; transform: translateX(-50%); border: 0; border-radius: 28px; padding: 9px 24px; color: white; background: linear-gradient(110deg,#14d9b5,#11c9cf); box-shadow: 0 6px 20px #14d9b555; font-size: 18px; white-space: nowrap; }
+.match-button small { font-size: 10px; }
+.bottom-nav { height: 70px; padding-bottom: env(safe-area-inset-bottom); }
+.bottom-nav button > span { font-size: 18px; }.bottom-nav small { font-size: 9px; }
+.bottom-nav .create-room { flex: 0 0 46px; width: 46px; height: 46px; }
+.subpage-heading { display: flex; align-items: center; justify-content: space-between; min-height: 50px; }
+.subpage-heading > button,.chat-page h1 button { border: 0; background: transparent; color: #7c3aed; font-size: 26px; }
+.top-tabs { display: flex; gap: 20px; }.top-tabs button { border: 0; background: none; color: #8a8493; font-size: 15px; }.top-tabs .selected { color: #211d2a; font-weight: 800; }
+.moment-card { overflow: hidden; margin: 4px 0 18px; border-radius: 18px; background: white; box-shadow: 0 3px 14px #241a3615; }
+.moment-visual { position: relative; width: 100%; height: min(64vh,520px); display: grid; place-items: center; border: 0; color: white; background: radial-gradient(ellipse at 45% 38%,#fbcfe8,#7c3aed 48%,#312e81); }
+.moment-two { background: radial-gradient(ellipse at 65% 30%,#fed7aa,#f472b6 48%,#4338ca); }
+.moment-play { display: grid; place-items: center; width: 70px; height: 70px; border-radius: 50%; background: #ffffff52; font-size: 28px; }
+.moment-caption { position: absolute; right: 16px; bottom: 18px; left: 16px; text-align: left; font-size: 20px; font-weight: 800; text-shadow: 0 2px 5px #312e81; }
+.moment-meta { display: flex; align-items: center; gap: 10px; padding: 12px 14px 4px; }.moment-user { display: grid; flex: 1; gap: 4px; }.moment-user small { color: #9690a2; font-size: 11px; }.moment-meta > button { border: 0; background: transparent; color: #777087; }
+.moment-text { margin: 8px 14px; font-size: 14px; }
+.moment-actions { display: flex; justify-content: space-around; border-top: 1px solid #f1eff5; padding: 10px 4px; }.moment-actions button { border: 0; background: none; color: #4c465c; font-size: 13px; }
+.chat-page h1,.games-page h1 { display: flex; align-items: center; justify-content: space-between; margin: 14px 2px; font-size: 25px; }
+.notification-banner { width: 100%; display: flex; justify-content: space-between; border: 0; border-radius: 14px; padding: 12px; color: white; background: linear-gradient(100deg,#facc15,#f97316); text-align: left; }
+.chat-shortcuts { display: grid; grid-template-columns: repeat(4,1fr); gap: 6px; padding: 18px 0; }
+.chat-shortcuts button { display: grid; justify-items: center; gap: 7px; border: 0; background: none; }.chat-shortcuts span { display: grid; place-items: center; width: 62px; height: 62px; border-radius: 21px; background: linear-gradient(145deg,#e0f2fe,#c4b5fd); font-size: 25px; }.chat-shortcuts small { color: #4c465c; font-weight: 700; }
+.conversation-list { display: grid; }
+.conversation { width: 100%; display: flex; align-items: center; gap: 12px; border: 0; padding: 14px 0; background: none; text-align: left; }
+.conversation .avatar { flex-basis: 52px; width: 52px; height: 52px; font-size: 18px; }
+.conversation-copy { min-width: 0; flex: 1; display: grid; gap: 6px; }.conversation-copy strong { font-size: 15px; }.conversation-copy small { overflow: hidden; color: #8d8795; text-overflow: ellipsis; white-space: nowrap; }
+.conversation-time { display: grid; justify-items: end; gap: 8px; color: #aaa4b5; font-size: 10px; }.conversation-time b { display: grid; place-items: center; min-width: 20px; height: 20px; border-radius: 50%; color: white; background: #f9735b; }
+.game-banner { width: 100%; display: grid; gap: 6px; min-height: 114px; border: 0; border-radius: 18px; color: #fff7b2; background: radial-gradient(ellipse,#65a30d,#14532d 60%,#312e81); font-size: 24px; font-weight: 900; }.game-banner small { color: white; font-size: 12px; }
+.games-page h2 { margin: 22px 0 12px; font-size: 18px; }.game-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; }.game-tile { min-height: 130px; display: grid; justify-items: center; align-content: center; gap: 7px; border: 1px solid #eeeaf5; border-radius: 17px; color: #312e81; background: linear-gradient(145deg,#fff,#ede9fe); }.game-tile > span { font-size: 34px; }.game-tile small { color: #9690a2; font-size: 10px; }
+.demo-note { color: #9993a3; font-size: 11px; text-align: center; }
+.profile-hero { margin: -10px -14px 0; padding: 25px 16px 16px; background: linear-gradient(145deg,#cffafe,#f5f3ff 70%); }.profile-user { display: flex; align-items: center; gap: 12px; }.profile-avatar { display: grid; place-items: center; width: 64px; height: 64px; border: 3px solid white; border-radius: 50%; color: white; background: linear-gradient(135deg,#f472b6,#7c3aed); font-size: 26px; font-weight: 800; }.profile-user div { flex: 1; }.profile-user h1 { margin: 0 0 4px; font-size: 18px; }.profile-user small { color: #777087; font-size: 11px; }.profile-user small button { border: 0; color: #7c3aed; background: none; }.profile-user > button { border: 0; background: none; font-size: 28px; }
+.profile-stats { display: flex; justify-content: space-around; padding-top: 19px; color: #777087; font-size: 11px; }.profile-stats span { display: grid; justify-items: center; gap: 2px; }.profile-stats strong { color: #211d2a; font-size: 19px; }
+.wallet-card { margin: 13px 0; border-radius: 18px; padding: 12px; background: #fff; box-shadow: 0 3px 16px #241a3610; }.wallet-balances { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }.wallet-balances button { display: grid; gap: 8px; border: 0; border-radius: 14px; padding: 13px 10px; text-align: left; background: linear-gradient(110deg,#fef3c7,#fff7db); }.wallet-balances button + button { background: linear-gradient(110deg,#cffafe,#e0f2fe); }.wallet-balances strong { font-size: 19px; }.wallet-balances small { color: #755014; }
+.profile-shortcuts { display: flex; justify-content: space-between; gap: 4px; padding-top: 14px; }.profile-shortcuts button { display: grid; justify-items: center; gap: 4px; border: 0; background: none; }.profile-shortcuts span { font-size: 24px; }.profile-shortcuts small { color: #4c465c; font-size: 9px; }
+.recharge-banner { width: 100%; display: flex; justify-content: space-between; border: 0; border-radius: 15px; padding: 15px; color: white; background: linear-gradient(105deg,#f59e0b,#f97316); font-weight: 800; }
+.settings-list { display: grid; margin: 13px 0; border-radius: 17px; padding: 4px 14px; background: white; box-shadow: 0 3px 16px #241a3610; }.settings-list button { min-height: 60px; display: flex; align-items: center; gap: 12px; border: 0; border-bottom: 1px solid #f3f1f6; background: none; text-align: left; }.settings-list button:last-child { border: 0; }.settings-list button span { width: 28px; color: #14b8a6; font-size: 20px; }.settings-list button b { margin-left: auto; color: #aaa4b5; font-size: 23px; }
+.chat-sheet { position: relative; display: flex; flex-direction: column; height: min(70vh,560px); margin-top: 18vh; border-radius: 24px 24px 0 0; padding: 22px 16px 16px; background: #fff; }.chat-sheet h2 { margin: 0 0 14px; }.close-chat { position: absolute; top: 15px; right: 16px; border: 0; background: none; font-size: 24px; }.chat-messages { flex: 1; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; padding: 10px 0; }.message { max-width: 82%; margin: 0; border-radius: 14px; padding: 10px 12px; background: #f3f0fa; }.message.sent { align-self: flex-end; color: white; background: #7c3aed; }.chat-compose { display: flex; gap: 8px; }.chat-compose input { flex: 1; min-width: 0; border: 1px solid #e5e1ef; border-radius: 12px; padding: 11px; }.chat-compose button { border: 0; border-radius: 12px; padding: 0 14px; color: white; background: #7c3aed; }
+.toast { position: fixed; z-index: 10; right: 20px; bottom: 88px; left: 20px; width: fit-content; max-width: calc(100vw - 40px); margin: auto; transform: translateY(10px); opacity: 0; pointer-events: none; border-radius: 20px; padding: 10px 16px; color: white; background: #282333eF; font-size: 13px; text-align: center; transition: opacity .2s, transform .2s; }.toast.visible { transform: translateY(0); opacity: 1; }
+@media (min-width:481px) { .match-button { bottom: 82px; } }
 
     </style>
   </head>
@@ -85,53 +162,19 @@ dialog::backdrop { background:rgba(23,19,43,.55); backdrop-filter:blur(4px); }
     </main>
 
     <main id="app" class="app hidden">
-      <header class="topbar">
-        <button class="profile" aria-label="প্রোফাইল"><span>আ</span></button>
+      <header class="topbar app-topbar">
         <div class="brand">Maat <strong>Live</strong></div>
-        <a id="download-button" class="install" href="https://github.com/forjk169-lang/maat-live/releases/download/v1.0.0/maat-live.html" download>ডাউনলোড</a>
+        <button id="coin-balance" class="coin-balance">🪙 1,591 <span>＋</span></button>
+        <button id="install-button" class="install hidden">ইনস্টল</button>
       </header>
-
-      <section class="stories" aria-label="লাইভ সদস্য">
-        <button class="story"><span class="story-ring live">সুমি</span></button>
-        <button class="story"><span class="story-ring live">রিয়া</span></button>
-        <button class="story"><span class="story-ring live">নাওমি</span></button>
-        <button class="story"><span class="story-ring">ইভা</span></button>
-      </section>
-
-      <section class="section-heading">
-        <h2>জনপ্রিয় রুম</h2>
-        <button>সবগুলো</button>
-      </section>
-
-      <section id="rooms" class="rooms">
-        <article class="room-card featured" data-room="বাংলা মিউজিক পার্টি">
-          <div class="room-cover music-cover">
-            <span class="live-badge">● LIVE</span>
-            <div class="visual"><span>🎵</span></div>
-          </div>
-          <div class="room-info">
-            <div><h3>বাংলা মিউজিক পার্টি</h3><p>২,৪১৮ শুনছেন</p></div>
-            <button class="join-button">যোগ দিন</button>
-          </div>
-        </article>
-        <article class="room-card" data-room="গপ্পো আর হাসি">
-          <div class="room-cover social-cover">
-            <span class="live-badge">● LIVE</span>
-            <div class="visual"><span>☕</span></div>
-          </div>
-          <div class="room-info">
-            <div><h3>গপ্পো আর হাসি</h3><p>৯৮৬ শুনছেন</p></div>
-            <button class="join-button">যোগ দিন</button>
-          </div>
-        </article>
-      </section>
-
+      <section id="page-content" class="page-content"></section>
       <nav class="bottom-nav" aria-label="মূল নেভিগেশন">
-        <button class="active" data-nav="home"><span>⌂</span><small>হোম</small></button>
-        <button data-nav="discover"><span>◎</span><small>খুঁজুন</small></button>
+        <button class="active" data-nav="home"><span>🏠</span><small>হোম</small></button>
+        <button data-nav="games"><span>🎮</span><small>গেমস</small></button>
+        <button data-nav="moments"><span>🌍</span><small>মোমেন্টস</small></button>
         <button id="create-room" class="create-room" aria-label="রুম তৈরি করুন"><span>＋</span></button>
-        <button data-nav="messages"><span>♡</span><small>মেসেজ</small></button>
-        <button data-nav="profile"><span>○</span><small>প্রোফাইল</small></button>
+        <button data-nav="chat"><span>💬</span><small>চ্যাট</small></button>
+        <button data-nav="profile"><span>👤</span><small>প্রোফাইল</small></button>
       </nav>
     </main>
 
@@ -153,75 +196,237 @@ dialog::backdrop { background:rgba(23,19,43,.55); backdrop-filter:blur(4px); }
         </div>
       </form>
     </dialog>
+    <dialog id="chat-dialog">
+      <form id="chat-form" class="chat-sheet">
+        <button id="close-chat" type="button" class="close-chat" aria-label="বন্ধ করুন">×</button>
+        <h2 id="chat-title">চ্যাট</h2>
+        <div id="chat-messages" class="chat-messages"><p class="message received">হ্যালো! কেমন আছেন? 😊</p></div>
+        <div class="chat-compose"><input id="chat-input" placeholder="মেসেজ লিখুন..." aria-label="মেসেজ লিখুন" /><button type="submit">পাঠান</button></div>
+      </form>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <script>
 const loginScreen = document.querySelector("#login-screen");
 const app = document.querySelector("#app");
+const pageContent = document.querySelector("#page-content");
 const loginForm = document.querySelector("#login-form");
 const loginError = document.querySelector("#login-error");
 const roomDialog = document.querySelector("#room-dialog");
+const chatDialog = document.querySelector("#chat-dialog");
 const roomTitle = document.querySelector("#room-title");
 const giftFeed = document.querySelector("#gift-feed");
 const micButton = document.querySelector("#mic-button");
 let micActive = false;
+let micStream;
+let activePage = "home";
+let activeFeed = "জনপ্রিয়";
+let toastTimer;
+let deferredInstallPrompt;
+
+const rooms = [
+  { name: "বাংলা মিউজিক পার্টি", host: "সুমি", viewers: "২,৪১৮", emoji: "🎵", color: "music-cover", type: "পার্টি" },
+  { name: "গল্প আর আড্ডা", host: "রিয়া", viewers: "৯৮৬", emoji: "☕", color: "social-cover", type: "লাইভ" },
+  { name: "রাত জাগা বন্ধুরা", host: "নাওমি", viewers: "৭৩২", emoji: "🌙", color: "ocean-cover", type: "পার্টি" },
+  { name: "গানের আসর", host: "ইভা", viewers: "৫৪১", emoji: "🎤", color: "sunset-cover", type: "লাইভ" },
+];
+
+function showToast(message) {
+  const toast = document.querySelector("#toast");
+  toast.textContent = message;
+  toast.classList.add("visible");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("visible"), 2400);
+}
+
+function roomCard(room) {
+  return `<article class="feed-card">
+    <button class="feed-cover ${room.color}" data-room="${room.name}" aria-label="${room.name} রুমে যোগ দিন">
+      <span class="live-badge">● ${room.type === "লাইভ" ? "LIVE" : "PARTY"}</span>
+      <span class="cover-avatar">${room.host.slice(0, 1)}</span>
+      <span class="cover-title">${room.emoji} ${room.name}</span>
+      <span class="viewer-count">👁 ${room.viewers}</span>
+      <span class="cover-video">▣</span>
+    </button>
+    <div class="feed-card-info"><span class="avatar avatar-${room.color}">${room.host.slice(0, 1)}</span><div><strong>${room.host}</strong><small>${room.type} রুম · ${room.viewers} জন শুনছেন</small></div><button class="mini-follow">＋</button></div>
+  </article>`;
+}
+
+function renderHome() {
+  pageContent.innerHTML = `<div class="home-page">
+    <div class="quick-actions"><button data-action="calendar">📅<small>ইভেন্ট</small></button><button data-action="rank">🏆<small>র‍্যাঙ্ক</small></button><button data-nav="games">🎮<small>গেমস</small></button></div>
+    <div class="story-row">${["সুমি", "রিয়া", "নাওমি", "ইভা"].map((name, i) => `<button class="story" data-action="story"><span class="story-ring ${i < 3 ? "live" : ""}">${name.slice(0, 1)}</span><small>${name}</small></button>`).join("")}</div>
+    <button class="promo-banner" data-action="agent"><span>✨ Maat Live ✨</span><strong>বন্ধুদের সাথে লাইভ আড্ডা</strong><small>পার্টিতে যোগ দিন · মজা ভাগ করে নিন</small></button>
+    <div class="feed-tabs">${["নতুন", "জনপ্রিয়", "ফলোয়িং"].map((tab) => `<button class="${activeFeed === tab ? "selected" : ""}" data-feed="${tab}">${tab}</button>`).join("")}<button class="filter-button" data-action="filter">☷</button></div>
+    <div class="feed-grid">${rooms.map(roomCard).join("")}</div>
+    <button class="match-button" data-action="match">💚 Match <small>বন্ধু খুঁজুন</small></button>
+  </div>`;
+}
+
+function renderMoments() {
+  pageContent.innerHTML = `<div class="subpage-heading"><div class="top-tabs"><button class="selected">ভিডিও</button><button>মোমেন্টস</button><button>ফলোয়িং</button></div><button data-action="post">＋</button></div>
+    <article class="moment-card"><button class="moment-visual moment-one" data-action="play-moment"><span class="moment-play">▶</span><span class="moment-caption">আজকের সুন্দর মুহূর্ত ✨</span></button><div class="moment-meta"><span class="avatar avatar-music-cover">স</span><div class="moment-user"><strong>সুমি আক্তার</strong><small>আজকের আড্ডা · ২ ঘণ্টা আগে</small></div><button data-action="more">•••</button></div><p class="moment-text">বন্ধুদের সাথে কাটানো সময়টাই সেরা 💜</p><div class="moment-actions"><button data-action="gift-moment">🎁 গিফট</button><button data-action="comment">💬 <span>১২</span></button><button data-action="like">♡ <span>৪৮</span></button></div></article>
+    <article class="moment-card"><button class="moment-visual moment-two" data-action="play-moment"><span class="moment-play">▶</span><span class="moment-caption">গানের আসর 🎶</span></button><div class="moment-meta"><span class="avatar avatar-social-cover">র</span><div class="moment-user"><strong>রিয়া রহমান</strong><small>গতকাল</small></div><button data-action="more">•••</button></div><p class="moment-text">একটু গান, অনেকটা ভালোবাসা 🎤</p><div class="moment-actions"><button data-action="gift-moment">🎁 গিফট</button><button data-action="comment">💬 <span>৬</span></button><button data-action="like">♡ <span>৩২</span></button></div></article>`;
+}
+
+const conversations = [
+  ["SKY", "হ্যালো! কেমন আছেন? 😊", "এখন", "13", "avatar-sky"],
+  ["MD Akash", "গেম খেলবেন? 🎮", "গতকাল", "1", "avatar-ocean-cover"],
+  ["Musa", "দারুণ লাগলো 🔥", "গতকাল", "", "avatar-sunset-cover"],
+  ["Rahat", "ছবি পাঠিয়েছেন", "সোম", "", "avatar-social-cover"],
+];
+
+function renderChat() {
+  pageContent.innerHTML = `<div class="chat-page"><h1>চ্যাট <button data-action="search">⌕</button></h1><button class="notification-banner" data-action="notifications">🔔 নোটিফিকেশন চালু করুন <span>›</span></button><div class="chat-shortcuts">${[["📞", "কল"], ["🔔", "মোমেন্টস"], ["💌", "সিস্টেম"], ["👥", "বন্ধু"]].map(([icon, label]) => `<button data-action="shortcut"><span>${icon}</span><small>${label}</small></button>`).join("")}</div>
+    <div class="conversation-list">${conversations.map(([name, message, time, unread, avatar]) => `<button class="conversation" data-chat="${name}"><span class="avatar ${avatar}">${name.slice(0, 1)}</span><span class="conversation-copy"><strong>${name}</strong><small>${message}</small></span><span class="conversation-time">${time}${unread ? `<b>${unread}</b>` : ""}</span></button>`).join("")}</div></div>`;
+}
+
+function renderGames() {
+  pageContent.innerHTML = `<div class="games-page"><h1>গেমস <span>⭐</span></h1><button class="game-banner" data-action="game">🌟 Lucky Star <small>প্রতিদিন খেলুন, মজা করুন!</small></button><h2>জনপ্রিয় গেম</h2><div class="game-grid">${[["🎡", "লাকি হুইল", "ফ্রি ডেমো"], ["🎲", "ডাইস গেম", "বন্ধুদের সাথে"], ["🃏", "কার্ড পার্টি", "শিগগিরই"], ["🧩", "পাজল টাইম", "ফ্রি ডেমো"]].map(([icon, name, label], i) => `<button class="game-tile game-tile-${i}" data-action="game"><span>${icon}</span><strong>${name}</strong><small>${label}</small></button>`).join("")}</div><p class="demo-note">এগুলো বিনোদনের ডেমো; এখানে টাকা বাজি বা আসল পুরস্কার নেই।</p></div>`;
+}
+
+function renderProfile() {
+  pageContent.innerHTML = `<div class="profile-page"><section class="profile-hero"><div class="profile-user"><span class="profile-avatar">আ</span><div><h1>আকাশ</h1><small>ID: 203960831 · <button data-action="copy-id">কপি</button></small></div><button data-action="edit-profile">›</button></div><div class="profile-stats"><span><strong>64</strong> ফলোয়ার</span><span><strong>126</strong> ফলোয়িং</span><span><strong>11</strong> বন্ধু</span></div></section>
+    <section class="wallet-card"><div class="wallet-balances"><button data-action="coins"><strong>🪙 1,591</strong><small>আমার কয়েন</small></button><button data-action="gems"><strong>💎 20,569</strong><small>আমার জেম</small></button></div><div class="profile-shortcuts">${[["🎒", "ব্যাকপ্যাক"], ["🎟️", "ইভেন্ট"], ["💞", "বন্ধু"], ["📋", "টাস্ক"], ["🤝", "এজেন্ট"]].map(([icon, label]) => `<button data-action="profile-shortcut"><span>${icon}</span><small>${label}</small></button>`).join("")}</div></section>
+    <button class="recharge-banner" data-action="recharge">✨ প্রথম রিচার্জে বোনাস <strong>ডেমো</strong></button>
+    <section class="settings-list">${[["♛", "আমার লেভেল"], ["◎", "ভাষা"], ["♙", "আমার প্রোফাইল"], ["▤", "সহায়তা ও মতামত"], ["⚙", "সেটিংস"]].map(([icon, label]) => `<button data-action="setting"><span>${icon}</span>${label}<b>›</b></button>`).join("")}</section>
+    <p class="demo-note">ডেমো প্রোফাইল—তথ্যগুলো শুধু এই নমুনা অ্যাপের জন্য।</p></div>`;
+}
+
+function renderPage(page) {
+  activePage = page;
+  const renderers = { home: renderHome, moments: renderMoments, games: renderGames, chat: renderChat, profile: renderProfile };
+  (renderers[page] || renderHome)();
+  document.querySelectorAll(".bottom-nav [data-nav]").forEach((button) => button.classList.toggle("active", button.dataset.nav === page));
+}
+
+function openRoom(name) {
+  roomTitle.textContent = name;
+  giftFeed.textContent = "রুমে স্বাগতম! (ডেমো)";
+  roomDialog.showModal();
+}
 
 loginForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  const phone = document.querySelector("#phone").value.trim();
-  const password = document.querySelector("#password").value;
-  if (phone === "1234" && password === "1234") {
+  if (document.querySelector("#phone").value.trim() === "1234" && document.querySelector("#password").value === "1234") {
     loginScreen.classList.add("hidden");
     app.classList.remove("hidden");
+    renderPage("home");
   } else {
     loginError.textContent = "নম্বর বা পাসওয়ার্ড ভুল হয়েছে";
   }
 });
 
-document.querySelectorAll(".join-button").forEach((button) => {
-  button.addEventListener("click", () => {
-    const card = button.closest(".room-card");
-    roomTitle.textContent = card.dataset.room;
-    giftFeed.textContent = "রুমে স্বাগতম!";
-    roomDialog.showModal();
-  });
+document.querySelector(".bottom-nav").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-nav]");
+  if (button) renderPage(button.dataset.nav);
 });
 
+document.querySelector("#create-room").addEventListener("click", () => openRoom("আপনার পার্টি রুম"));
 document.querySelector("#leave-button").addEventListener("click", () => roomDialog.close());
+document.querySelector("#coin-balance").addEventListener("click", () => showToast("কয়েন কেনার সুবিধা ডেমোতে চালু নয়"));
+const installButton = document.querySelector("#install-button");
+window.addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  installButton.classList.remove("hidden");
+});
+installButton.addEventListener("click", async () => {
+  if (!deferredInstallPrompt) {
+    showToast("Chrome মেনু ⋮ থেকে ‘অ্যাপ ইনস্টল করুন’ নির্বাচন করুন");
+    return;
+  }
+  deferredInstallPrompt.prompt();
+  await deferredInstallPrompt.userChoice;
+  deferredInstallPrompt = undefined;
+  installButton.classList.add("hidden");
+});
+document.querySelector("#gift-button").addEventListener("click", () => { giftFeed.textContent = "আপনি একটি গোলাপ 🌹 গিফট দিলেন! (ডেমো)"; });
 
 micButton.addEventListener("click", async () => {
-  micActive = !micActive;
-  micButton.classList.toggle("on", micActive);
-  micButton.textContent = micActive ? "🔴" : "🎤";
   if (micActive) {
-    try {
-      await navigator.mediaDevices.getUserMedia({ audio: true });
-      giftFeed.textContent = "আপনার মাইক্রোফোন চালু আছে";
-    } catch {
-      micActive = false;
-      micButton.classList.remove("on");
-      micButton.textContent = "🎤";
-      giftFeed.textContent = "মাইক্রোফোন অনুমতি পাওয়া যায়নি";
-    }
+    micStream?.getTracks().forEach((track) => track.stop());
+    micStream = undefined;
+    micActive = false;
+    micButton.classList.remove("on");
+    micButton.textContent = "🎤";
+    giftFeed.textContent = "মাইক্রোফোন বন্ধ করা হয়েছে";
+    return;
+  }
+  try {
+    micStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    micActive = true;
+    micButton.classList.add("on");
+    micButton.textContent = "🔴";
+    giftFeed.textContent = "আপনার মাইক্রোফোন চালু আছে";
+  } catch {
+    giftFeed.textContent = "মাইক্রোফোন অনুমতি পাওয়া যায়নি";
   }
 });
-
-document.querySelector("#gift-button").addEventListener("click", () => {
-  giftFeed.textContent = "আপনি একটি গোলাপ 🌹 গিফট দিলেন!";
+roomDialog.addEventListener("close", () => {
+  micStream?.getTracks().forEach((track) => track.stop());
+  micStream = undefined;
+  micActive = false;
+  micButton.classList.remove("on");
+  micButton.textContent = "🎤";
 });
 
-document.querySelector("#create-room").addEventListener("click", () => {
-  roomTitle.textContent = "আপনার পার্টি রুম";
-  giftFeed.textContent = "নতুন রুম প্রস্তুত!";
-  roomDialog.showModal();
+pageContent.addEventListener("click", (event) => {
+  const navButton = event.target.closest("[data-nav]");
+  if (navButton) { renderPage(navButton.dataset.nav); return; }
+  const room = event.target.closest("[data-room]");
+  if (room) { openRoom(room.dataset.room); return; }
+  const tab = event.target.closest("[data-feed]");
+  if (tab) { activeFeed = tab.dataset.feed; renderHome(); return; }
+  const chat = event.target.closest("[data-chat]");
+  if (chat) {
+    document.querySelector("#chat-title").textContent = chat.dataset.chat;
+    chatDialog.showModal();
+    return;
+  }
+  const action = event.target.closest("[data-action]")?.dataset.action;
+  if (!action) return;
+  const messages = {
+    calendar: "ইভেন্ট ফিচার শিগগিরই আসছে",
+    rank: "র‍্যাঙ্ক তালিকা ডেমো",
+    story: "লাইভ স্টোরি শিগগিরই আসছে",
+    agent: "এজেন্ট ফিচার ডেমো",
+    filter: "ফিল্টার অপশন শিগগিরই আসছে",
+    match: "Match ফিচার ডেমোতে তৈরি",
+    post: "নতুন মোমেন্ট পোস্ট শিগগিরই আসছে",
+    "play-moment": "ভিডিও প্লেব্যাক ডেমো",
+    "gift-moment": "গিফট পাঠানো হয়েছে 🎁 (ডেমো)",
+    comment: "কমেন্ট ফিচার শিগগিরই আসছে",
+    like: "লাইক করা হয়েছে 💜",
+    more: "আরও অপশন শিগগিরই আসছে",
+    search: "চ্যাট সার্চ শিগগিরই আসছে",
+    notifications: "নোটিফিকেশন ডেমোতে নিষ্ক্রিয়",
+    shortcut: "এই ফিচারটি শিগগিরই আসছে",
+    game: "গেমটি ডেমো—কোনো আসল পুরস্কার বা লেনদেন নেই",
+    "copy-id": "ডেমো ID: 203960831",
+    "edit-profile": "প্রোফাইল এডিট ডেমো",
+    coins: "কয়েনের ব্যালেন্স ডেমো",
+    gems: "জেমের ব্যালেন্স ডেমো",
+    "profile-shortcut": "এই অপশনটি শিগগিরই আসছে",
+    recharge: "পেমেন্ট ডেমোতে চালু নয়",
+    setting: "সেটিংস ডেমো",
+  };
+  showToast(messages[action] || "ডেমো ফিচার");
 });
 
-document.querySelectorAll(".bottom-nav button[data-nav]").forEach((button) => {
-  button.addEventListener("click", () => {
-    document.querySelectorAll(".bottom-nav button").forEach((item) => item.classList.remove("active"));
-    button.classList.add("active");
-  });
+document.querySelector("#close-chat").addEventListener("click", () => chatDialog.close());
+document.querySelector("#chat-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const input = document.querySelector("#chat-input");
+  const message = input.value.trim();
+  if (!message) return;
+  const bubble = document.createElement("p");
+  bubble.className = "message sent";
+  bubble.textContent = message;
+  document.querySelector("#chat-messages").append(bubble);
+  input.value = "";
 });
 
-if ("serviceWorker" in navigator) {
+if ("serviceWorker" in navigator && /^https?:$/.test(window.location.protocol)) {
   window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js"));
 }
 
