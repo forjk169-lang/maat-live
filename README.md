@@ -8,7 +8,7 @@ A public live-party web app demo with PWA installation support.
 
 ## সরাসরি ডাউনলোড
 
-[Maat Live PWA ডাউনলোড করুন](https://github.com/forjk169-lang/maat-live/raw/main/maat-live-pwa.zip)
+[Maat Live PWA সরাসরি ডাউনলোড করুন](https://github.com/forjk169-lang/maat-live/releases/download/v1.0.0/maat-live-pwa.zip)
 
 ## Local preview
 
